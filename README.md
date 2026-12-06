@@ -76,6 +76,10 @@ const assem = {
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" />
 
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,cpp" />
+
 ### Tools & Workflow
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,figma" />
@@ -84,7 +88,7 @@ const assem = {
 
 | Category | Technologies |
 |---|---|
-| Languages | HTML5, CSS3, JavaScript |
+| Languages | HTML5, CSS3, JavaScript, Python, C++ |
 | Frontend | React, Bootstrap, Tailwind CSS |
 | Concepts | Responsive Design, UI Implementation, API Integration |
 | Tools | Git, GitHub, VS Code, Vercel, Figma |
