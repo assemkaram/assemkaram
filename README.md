@@ -103,6 +103,44 @@ const assem = {
 <tr>
 <td width="50%" valign="top">
 
+### 🖥️ PartSync
+
+<a href="https://github.com/assemkaram/PartSync">
+  <img src="./assets/projects/partsync.png" width="100%" alt="PartSync" />
+</a>
+
+An AI-assisted PC building platform that helps you choose components and check compatibility, developed as part of a team.
+
+**Highlights:**
+- Builder, Smart Builder, and AI Advisor
+- Compatibility, power, and budget checks
+- English and Arabic support with light and dark themes
+
+[View Repository](https://github.com/assemkaram/PartSync)
+
+</td>
+<td width="50%" valign="top">
+
+### 🍳 Recipe Finder
+
+<a href="https://github.com/assemkaram/Recipe-Finder">
+  <img src="./assets/projects/recipe-finder.png" width="100%" alt="Recipe Finder (Tastebook)" />
+</a>
+
+A recipe search app (Tastebook) for finding dishes by name or cuisine.
+
+**Highlights:**
+- Search recipes and browse results as cards
+- Cuisine tags, cooking time, calories, ratings, and difficulty
+- Clean, responsive card layout
+
+[View Repository](https://github.com/assemkaram/Recipe-Finder)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 📋 TaskFlow
 
 <a href="https://assemkaram.github.io/TaskFlow/">
