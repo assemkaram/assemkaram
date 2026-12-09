@@ -196,19 +196,20 @@ A responsive web project built using HTML, CSS, JavaScript, and Bootstrap.
 </td>
 <td width="50%" valign="top">
 
-### ✅ To-Do App
+### 🛍️ Mercer
 
-<a href="https://assemkaram.github.io/To-Do/">
-  <img src="./assets/projects/todo.png" width="100%" alt="To-Do App" />
+<a href="https://github.com/assemkaram/Mercer">
+  <img src="./assets/projects/mercer.png" width="100%" alt="Mercer" />
 </a>
 
-A JavaScript task management application.
+An e-commerce storefront for browsing products, searching the catalogue, and managing a shopping cart.
 
 **Highlights:**
-- Add and manage daily tasks
-- Built with vanilla JavaScript
+- Product catalogue with search and categories
+- Featured collections and shopping cart
+- User account with sign in and sign out
 
-[Live Demo](https://assemkaram.github.io/To-Do/)
+[View Repository](https://github.com/assemkaram/Mercer)
 
 </td>
 </tr>
