@@ -9,31 +9,31 @@
 <br/><br/>
 
 <a href="https://assem-karam-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-39D98A?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-1f9d63?style=flat-square&labelColor=0d1117&logo=googlechrome&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/assemkaram">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-1f7a4d?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-1f9d63?style=flat-square&labelColor=0d1117&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://drive.google.com/drive/folders/1y4XgSw_5BSIILB7dgsxvUgwScTQC2Nq9?usp=sharing">
-  <img src="https://img.shields.io/badge/CV-Show%20CV-2fbf7a?style=for-the-badge&logo=googledrive&logoColor=white" />
+  <img src="https://img.shields.io/badge/CV-Show%20CV-1f9d63?style=flat-square&labelColor=0d1117&logo=googledrive&logoColor=white" />
 </a>
 <a href="https://linktr.ee/AsssemKaram">
-  <img src="https://img.shields.io/badge/Freelance-Platforms-39D98A?style=for-the-badge&logo=linktree&logoColor=white" />
+  <img src="https://img.shields.io/badge/Freelance-Platforms-1f9d63?style=flat-square&labelColor=0d1117&logo=linktree&logoColor=white" />
 </a>
 <a href="https://t.me/AssemKaramDev">
-  <img src="https://img.shields.io/badge/Telegram-Channel-1f7a4d?style=for-the-badge&logo=telegram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Telegram-Channel-1f9d63?style=flat-square&labelColor=0d1117&logo=telegram&logoColor=white" />
 </a>
 <a href="https://github.com/assemkaram">
-  <img src="https://img.shields.io/badge/GitHub-Follow-0b2e1f?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Follow-1f9d63?style=flat-square&labelColor=0d1117&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=assemkaram&label=Profile%20Views&color=39D98A&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=assemkaram&label=Profile%20Views&color=1f9d63&style=flat-square&labelColor=0d1117" />
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 👨‍💻 About Me
 
@@ -66,7 +66,7 @@ const assem = {
 };
 ```
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
@@ -93,7 +93,7 @@ const assem = {
 | Concepts | Responsive Design, UI Implementation, API Integration |
 | Tools | Git, GitHub, VS Code, Vercel, Figma |
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🚀 Featured Projects
 
@@ -109,14 +109,14 @@ const assem = {
   <img src="./assets/projects/partsync.png" width="100%" alt="PartSync" />
 </a>
 
-An AI-assisted PC building platform that helps you choose components and check compatibility, developed as part of a team.
+An AI-assisted PC building platform that helps you choose components and check compatibility. A team graduation project at DEPI.
 
 **Highlights:**
 - Builder, Smart Builder, and AI Advisor
 - Compatibility, power, and budget checks
 - English and Arabic support with light and dark themes
 
-[View Repository](https://github.com/assemkaram/PartSync)
+[View Repository](https://github.com/assemkaram/PartSync) · [Live Demo](https://partsync-app.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
@@ -253,7 +253,7 @@ A website for an equestrian brand showcasing horses, training, and breeding.
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 📈 Contribution Activity
 
@@ -280,7 +280,7 @@ A website for an equestrian brand showcasing horses, training, and breeding.
 <br/><br/>
 
 <img
-  src="https://streak-stats.demolab.com?user=assemkaram&theme=dark&hide_border=true&background=0b2e1f&ring=39D98A&fire=39D98A&currStreakLabel=39D98A"
+  src="https://streak-stats.demolab.com?user=assemkaram&theme=dark&hide_border=true&background=0d1117&ring=39D98A&fire=39D98A&currStreakLabel=39D98A"
   width="70%"
   alt="GitHub Streak Stats"
 />
@@ -295,7 +295,7 @@ A website for an equestrian brand showcasing horses, training, and breeding.
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 📊 GitHub Statistics
 
@@ -305,52 +305,49 @@ A website for an equestrian brand showcasing horses, training, and breeding.
 
 <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=assemkaram&theme=github_dark" />
 
-
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🎓 Education & Learning
 
-- **Fayoum University** — Faculty of Computers and Artificial Intelligence.
-- **NTI** — Web Design Training.
-- **DEPI** — Front-End React Development.
+| | Institution | Focus |
+|---|---|---|
+| 🎓 | **Fayoum University** | Faculty of Computers and Artificial Intelligence |
+| 💻 | **NTI** | Web Design Training |
+| ⚛️ | **DEPI** | Front-End React Development |
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🌐 Connect With Me
 
 <div align="center">
 
 <a href="https://assem-karam-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-39D98A?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-1f9d63?style=flat-square&labelColor=0d1117&logo=googlechrome&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/assemkaram">
-  <img src="https://img.shields.io/badge/LinkedIn-1f7a4d?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-1f9d63?style=flat-square&labelColor=0d1117&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://drive.google.com/drive/folders/1y4XgSw_5BSIILB7dgsxvUgwScTQC2Nq9?usp=sharing">
-  <img src="https://img.shields.io/badge/CV-2fbf7a?style=for-the-badge&logo=googledrive&logoColor=white" />
+  <img src="https://img.shields.io/badge/CV-Show%20CV-1f9d63?style=flat-square&labelColor=0d1117&logo=googledrive&logoColor=white" />
 </a>
 <a href="https://linktr.ee/AsssemKaram">
-  <img src="https://img.shields.io/badge/Freelance%20Platforms-39D98A?style=for-the-badge&logo=linktree&logoColor=white" />
+  <img src="https://img.shields.io/badge/Freelance-Platforms-1f9d63?style=flat-square&labelColor=0d1117&logo=linktree&logoColor=white" />
 </a>
 <a href="https://t.me/AssemKaramDev">
-  <img src="https://img.shields.io/badge/Telegram-1f7a4d?style=for-the-badge&logo=telegram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Telegram-Channel-1f9d63?style=flat-square&labelColor=0d1117&logo=telegram&logoColor=white" />
 </a>
 <a href="https://github.com/assemkaram">
-  <img src="https://img.shields.io/badge/GitHub-0b2e1f?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Follow-1f9d63?style=flat-square&labelColor=0d1117&logo=github&logoColor=white" />
 </a>
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
 
-### ✨ Thanks for visiting my profile!
-
-*Always learning, building, and improving.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2e1f,50:1f7a4d,100:39D98A&height=120&section=footer" width="100%" />
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting my profile" />
 
 </div>
